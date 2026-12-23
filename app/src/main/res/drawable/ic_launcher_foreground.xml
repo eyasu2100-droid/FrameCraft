@@ -1,0 +1,40 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer architectural window frame -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M28,24h52c2.2,0 4,1.8 4,4v52c0,2.2 -1.8,4 -4,4H28c-2.2,0 -4,-1.8 -4,-4V28c0,-2.2 1.8,-4 4,-4z" />
+    <!-- Left glazing bay -->
+    <path
+        android:fillColor="#BAE6FD"
+        android:pathData="M31,31h20v46H31z" />
+    <!-- Right top glazing bay -->
+    <path
+        android:fillColor="#7DD3FC"
+        android:pathData="M57,31h20v20H57z" />
+    <!-- Right bottom glazing bay -->
+    <path
+        android:fillColor="#93C5FD"
+        android:pathData="M57,57h20v20H57z" />
+    <!-- European swing triangle indicator on left sash -->
+    <path
+        android:strokeColor="#0F2D4A"
+        android:strokeWidth="1.6"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M31,31L51,54L31,77" />
+    <!-- Amber accent tilt indicator on right bottom sash -->
+    <path
+        android:strokeColor="#D97706"
+        android:strokeWidth="1.8"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M57,77L67,57L77,77" />
+    <!-- Window handle -->
+    <path
+        android:fillColor="#0F2D4A"
+        android:pathData="M48,50h2v8h-2z" />
+</vector>
